@@ -12,19 +12,19 @@ jobs:
   update-dependencies:
     runs-on: ubuntu-24.04
     steps:
-    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
-    - uses: "opensafely-core/setup-action@1f93a08c6e31a75b0908fcac5d25c2cf729c31f2" # v1
+    - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+    - uses: "opensafely-core/setup-action@fc0f6e03d1a6fe8c53ff686b310dd08be072b8c8" # v1.9.0
       with:
         install-uv: true
         install-just: true
 
-    - uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3
+    - uses: actions/create-github-app-token@f418cff399f7aef4c2f0ad47e25ca7a6abbdd6fc # v3.4.0
       id: generate-token
       with:
         app-id: 1031449  # opensafely-core Create PR app
         private-key: ${{ secrets.CREATE_PR_APP_PRIVATE_KEY }}
 
-    - uses: bennettoxford/update-dependencies-action@b77a22bcfe1d06020d908e64c9828fe944da3a5e # v1
+    - uses: bennettoxford/update-dependencies-action@ee0450e084dc9b8ecce8d2988a9bb79e57844906 # v1
       id: update
       with:
         token: ${{ steps.generate-token.outputs.token }}

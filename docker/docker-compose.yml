@@ -8,16 +8,13 @@ services:
       # path relative to context
       dockerfile: docker/Dockerfile
       # the production stage in the Dockerfile
-      target: sqlrunner-prod # CHANGE ME!
+      target: sqlrunner-prod
       args:
         # this makes the image work for later cache_from: usage
         - BUILDKIT_INLINE_CACHE=1
         # dynamic env vars supplied by just
         - BUILD_DATE
         - GITREF
-        # env vars from .env
-        - UBUNTU_VERSION
-        - UV_VERSION
     # use dockers builitin PID daemon
     init: true
 
