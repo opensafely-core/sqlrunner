@@ -7,7 +7,7 @@
 
   dependencies = [
     "pymssql<=2.4.6",
-    "sqlglot<=30.34.0",
+    "sqlglot<=30.35.0",
     "structlog<=26.1.0",
 ]
 
@@ -58,9 +58,9 @@ isort.lines-after-imports = 2
 
 [dependency-groups]
 dev = [
-    "coverage<=7.17.3",
+    "coverage<=7.17.5",
     "docker<=7.2.0",
     "pre-commit<=4.7.0",
     "pytest<=9.2.0",
-    "ruff<=0.17.5",
+    "ruff<=0.17.6",
 ]
