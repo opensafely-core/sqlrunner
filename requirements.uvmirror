@@ -35,7 +35,7 @@ pluggy==1.7.0
 pre-commit==4.7.0
 pygments==2.21.0
     # via pytest
-pymssql==2.4.7
+pymssql==2.4.8
     # via sqlrunner
 pytest==9.2.0
 python-discovery==1.9.11
@@ -46,8 +46,8 @@ pyyaml==6.0.4
     # via pre-commit
 requests==2.34.2
     # via docker
-ruff==0.17.6
-sqlglot==30.39.0
+ruff==0.17.7
+sqlglot==30.40.0
     # via sqlrunner
 structlog==26.1.0
     # via sqlrunner
