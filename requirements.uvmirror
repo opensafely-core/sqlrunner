@@ -9,16 +9,16 @@ charset-normalizer==3.5.3
 colorama==0.4.6 ; sys_platform == 'win32'
     # via pytest
 coverage==7.18.0
-distlib==0.4.4
+distlib==0.4.5
     # via virtualenv
 docker==7.2.0
-filelock==4.4.0
+filelock==4.6.1
     # via
     #   python-discovery
     #   virtualenv
 identify==2.6.20
     # via pre-commit
-idna==3.21
+idna==3.22
     # via requests
 iniconfig==2.3.1
     # via pytest
@@ -28,7 +28,7 @@ packaging==26.4
     # via
     #   pytest
     #   virtualenv
-platformdirs==4.14.10
+platformdirs==4.15.1
     # via virtualenv
 pluggy==1.7.0
     # via pytest
@@ -38,11 +38,11 @@ pygments==2.21.0
 pymssql==2.4.8
     # via sqlrunner
 pytest==9.2.0
-python-discovery==1.9.11
+python-discovery==1.9.14
     # via virtualenv
 pywin32==312 ; sys_platform == 'win32'
     # via docker
-pyyaml==6.0.4
+pyyaml==6.0.5
     # via pre-commit
 requests==2.34.2
     # via docker
@@ -51,9 +51,9 @@ sqlglot==30.40.0
     # via sqlrunner
 structlog==26.1.0
     # via sqlrunner
-urllib3==2.8.0
+urllib3==2.8.1
     # via
     #   docker
     #   requests
-virtualenv==21.17.0
+virtualenv==21.18.1
     # via pre-commit
