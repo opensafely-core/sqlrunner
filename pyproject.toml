@@ -6,8 +6,8 @@
   requires-python = ">=3.14"
 
   dependencies = [
-    "pymssql<=2.4.7",
-    "sqlglot<=30.39.0",
+    "pymssql<=2.4.8",
+    "sqlglot<=30.40.0",
     "structlog<=26.1.0",
 ]
 
@@ -62,5 +62,5 @@ dev = [
     "docker<=7.2.0",
     "pre-commit<=4.7.0",
     "pytest<=9.2.0",
-    "ruff<=0.17.6",
+    "ruff<=0.17.7",
 ]
