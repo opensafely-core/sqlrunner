@@ -12,7 +12,7 @@ coverage==7.18.0
 distlib==0.4.5
     # via virtualenv
 docker==7.2.0
-filelock==4.6.1
+filelock==4.7.0
     # via
     #   python-discovery
     #   virtualenv
@@ -28,17 +28,17 @@ packaging==26.4
     # via
     #   pytest
     #   virtualenv
-platformdirs==4.15.1
+platformdirs==4.16.0
     # via virtualenv
 pluggy==1.7.0
     # via pytest
 pre-commit==4.7.0
-pygments==2.21.0
+pygments==2.21.1
     # via pytest
 pymssql==2.4.8
     # via sqlrunner
 pytest==9.2.0
-python-discovery==1.9.14
+python-discovery==1.9.15
     # via virtualenv
 pywin32==312 ; sys_platform == 'win32'
     # via docker
@@ -55,5 +55,5 @@ urllib3==2.8.1
     # via
     #   docker
     #   requests
-virtualenv==21.18.1
+virtualenv==21.19.0
     # via pre-commit
